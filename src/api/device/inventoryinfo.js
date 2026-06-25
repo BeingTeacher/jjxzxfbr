@@ -1,11 +1,11 @@
 import request from '@/utils/request'
 
 // 分页查询库存信息
-export function getInventoryInfoPage(params) {
+export function getInventoryInfoPage(data) {
   return request({
     url: '/device/inventoryinfo/page',
-    method: 'get',
-    params
+    method: 'post',
+    data
   })
 }
 
